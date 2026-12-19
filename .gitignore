@@ -1,0 +1,10 @@
+data/
+models/
+mlruns/
+venv/
+.env
+kaggle.json
+__pycache__/
+.ipynb_checkpoints/
+*.parquet
+*.csv
